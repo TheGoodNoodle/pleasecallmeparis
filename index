@@ -1,0 +1,109 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+  <title>PROJECT DOSSIER // SUBJECT_01</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <style type="text/css">
+    body {
+      background-color: #d4d0c8;
+      color: #000000;
+      font-family: "Times New Roman", Times, serif;
+      font-size: 15px;
+      margin: 20px;
+    }
+    table.main-frame {
+      width: 680px;
+      background-color: #ffffff;
+      border: 2px outset #ffffff;
+    }
+    td.header-bar {
+      background-color: #000080;
+      color: #ffffff;
+      font-family: "Courier New", Courier, monospace;
+      font-weight: bold;
+      font-size: 14px;
+      padding: 6px 10px;
+    }
+    td.sidebar {
+      width: 160px;
+      background-color: #efefef;
+      border-right: 1px solid #808080;
+      vertical-align: top;
+      padding: 10px;
+      font-family: Verdana, Arial, sans-serif;
+      font-size: 11px;
+    }
+    td.content {
+      vertical-align: top;
+      padding: 18px;
+      line-height: 1.45;
+    }
+    h1 {
+      font-size: 20px;
+      margin-top: 0;
+      border-bottom: 1px solid #000000;
+      padding-bottom: 4px;
+    }
+    .mono {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 12px;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid #808080;
+    }
+  </style>
+</head>
+<body>
+
+<center>
+  <table class="main-frame" cellpadding="0" cellspacing="0">
+    <tr>
+      <td colspan="2" class="header-bar">
+        C:\PROJECTS\PERSONA_STUDY\INDEX.HTML
+      </td>
+    </tr>
+    <tr>
+      <td class="sidebar">
+        <b>NAVIGATION</b><br><br>
+        &raquo; <a href="#premise">The Premise</a><br>
+        &raquo; <a href="#subject">The Subject</a><br>
+        &raquo; <a href="#logs">Field Logs</a><br>
+        &raquo; <a href="mailto:you@example.com">Correspondence</a>
+        <br><br>
+        <hr>
+        <span class="mono">
+          STATUS: ACTIVE<br>
+          LAST UPDATED:<br>
+          12/16/2026
+        </span>
+      </td>
+      <td class="content">
+        <h1 id="premise">STATEMENT OF INTENT</h1>
+        <p>
+          This page documents an ongoing performance and writing exercise. For the duration of this project, I am inhabiting the behavioral, linguistic, and aesthetic parameters of a fictional character.
+        </p>
+        <p>
+          Unlike traditional theater, there is no stage boundary. The text archived here serves as both the blueprint for the persona and the record of its execution.
+        </p>
+
+        <h1 id="subject">SUBJECT PARAMETERS</h1>
+        <ul>
+          <li><b>Designation:</b> [Character Name]</li>
+          <li><b>Duration:</b> [Start Date] – [End Date]</li>
+          <li><b>Primary Directives:</b> [Core rules or constraints you are following]</li>
+        </ul>
+
+        <h1 id="logs">DOCUMENTATION</h1>
+        <p class="mono">
+          [ENTRY 001] — Initial fabrication of wardrobe and speech patterns.
+        </p>
+      </td>
+    </tr>
+  </table>
+  <br>
+  <span class="mono">Best viewed in 800x600 resolution.</span>
+</center>
+
+</body>
+</html>
